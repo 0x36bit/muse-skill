@@ -1,0 +1,5 @@
+name: "muse-viral-animation-studio"
+title: "Muse Viral Animation Studio (Dual-Mode Pipeline)"
+description: "Pipeline produksi video animasi viral vertikal 9:16 (1080x1920) dengan 2 mode resmi: Mode A (Drama Cerita Kartun 2D kepala bulat putih + lengan garis hitam di atas latar ilustrasi lokal) dan Mode B (Simulasi Edukasi 3D Three.js low-poly + diagram jalur + badge status + karakter 2D cut-out). Wajib dipakai dari penulisan naskah hingga render MP4 akselerasi GPU tanpa API AI video 403."
+category: "Work and knowledge"
+include_in_prompt: true

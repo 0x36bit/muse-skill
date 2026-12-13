@@ -1,0 +1,5 @@
+name: "clipsbox-daily-production"
+title: "ClipsBox Daily Video Production SOP"
+description: "SOP produksi video harian otomatis untuk kanal ClipsBox (Mode A Drama Lokal & Mode B Edukasi/Keselamatan 3D) dengan standar naskah anti-AI slop, voiceover ekspresif, dan render 1080x1920 full-bleed di VM. Gunakan setiap kali membuat, merender, atau menjadwalkan video ClipsBox."
+category: "Work and knowledge"
+include_in_prompt: true
