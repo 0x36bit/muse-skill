@@ -68,18 +68,6 @@ Fakta wajib diverifikasi dari sumber berita kredibel; cantumkan sumber di file n
 - Frame thumbnail 0,1 detik di ujung video wajib untuk bahan pilih cover Shorts di HP.
 - Ritme channel: 2 video/hari slot 09.00 & 21.00 WIB (keputusan user 2026-12-16, superseding 12.00 & 19.00), preview APPROVE dulu sebelum upload/jadwal.
 
-## Variasi kinetic-black (adaptasi reel-skills, disetujui user 2026-12-15)
-- Sumber: gaya kinetic-black repo satyaxbt/reel-skills (MIT, atribusi di kinetic-black/LICENSE-reel-skills.txt), tes VM berhasil render 61 detik 1080x1920. Template adaptasi: kinetic-black/kinetic_black.py + README.md di folder skill ini.
-- Kapan dipakai: segmen data/angka/kinetic typography — hook angka gila, perbandingan nilai, count-up, punchline satu kata. Cutaway full-frame 2-4 detik per beat, maks ~2 beat per episode kecuali hook. Bukan pengganti footage: footage nyata 40-50% tetap wajib.
-- Aturan wajib tetap berlaku: TANPA progress bar (bawaan contoh repo dibuang), aksen amber Lampu Kuning, subtitle Raymond Chin sentence case pop-in <=80ms tanpa pill abu di latar hitam, angka selalu sans-serif format Indonesia, timing beat terkunci TTS dan punchline tidak bocor duluan, footage tidak berulang antarvideo, kartu kliping kecil hanya aksen, outro subscribe padat maks 3 detik format baku, QC frame per frame nol overlap.
-
-### Standar voiceover ElevenLabs (2026-12-15, pilihan utama)
-- Voiceover utama memakai ElevenLabs (akun user terhubung; CLI <elevenlabs-cli>, tool creative_generate_speech, model eleven_v4). Voice baku: Ahmad `<voice-id-pria>` (narator/karakter pria), Vanya `<voice-id-wanita-1>` dan Widya `<voice-id-wanita-2>` (karakter wanita asli, DILARANG pitch-shift pria jadi wanita).
-- Pakai timestamp per kata dari ElevenLabs untuk mengunci timing subtitle dan lip-sync persis ke audio; aturan ekspresi/tanda baca/fonetik TTS tetap berlaku, subtitle tetap bentuk benar.
-- SEKALI GENERATE PER KARAKTER (2026-12-15, user keberatan approve berulang; allow-always generate belum terpasang): gabungkan SELURUH naskah satu karakter/voice dalam SATU panggilan creative_generate_speech per video, DILARANG generate per baris/per kalimat. Multi-karakter maksimal satu panggilan per karakter per video. Potong audio per kalimat/adegan dari timestamp per kata untuk timing subtitle/lip-sync. Estimate_only boleh sekali di awal bila perlu, jangan estimate berulang per baris.
-- Biaya: cek estimate_only sebelum generate panjang, generations_count 1, JANGAN retry generate yang sama (kena biaya lagi). Tes acuan ~48,5 kredit per ~100 karakter.
-- TTS lama (<tts-cli>) hanya fallback bila kredit ElevenLabs habis atau generate gagal; laporkan jujur di preview bila fallback dipakai.
-- Audio final tetap AAC 48kHz stereo, -14 LUFS, TP <= -1,0 dB, tanpa BGM berhak cipta.
 
 ## Pelajaran retensi Shorts (data 2026-12-15, keputusan user)
 - Data acuan: episode 1 Startup Rp1,6T 1.167 views, 9 likes (like ratio 0,77%), channel 17 subs. Bukan cap/shadowban: lolos tes awal, gagal naik gelombang karena swipe dan engagement lemah.
@@ -93,7 +81,6 @@ Fakta wajib diverifikasi dari sumber berita kredibel; cantumkan sumber di file n
 ## PIVOT TARGET LUAR FULL ENGLISH (user 2026-12-15 19:27 WIB, superseding target Indonesia)
 - Lampu Kuning mulai episode baru target penonton luar/global, FULL ENGLISH: narator English natural (ElevenLabs English voice, sekali generate per video), subtitle English, judul/deskripsi/tags/thumbnail text English. Brand tetap Lampu Kuning, outro English singkat.
 - Topik global: teknologi, bisnis raksasa, uang, AI, skandal perusahaan, shutdown, cyberattack, CEO. Hook frame pertama konflik + angka besar English, twist 10-15 detik, durasi tes 35-45 detik satu ide (fleksibel bila cerita butuh), loop ending, pinned question English.
-- Aturan retensi/visual tetap: footage nyata baru 40-50% tidak berulang antar episode, kartu kliping kecil aksen + stabilo kuning, kinetic-black maks ~2 beat, subtitle Raymond Chin sentence case 1-3 kata pop-in <=80ms, angka sans format English ($100M, 83 million), -14 LUFS AAC 48kHz stereo, QC frame per frame, preview APPROVE sebelum upload.
 - Fakta wajib >=2 sumber kredibel (Reuters/AP/CNN/TechCrunch/company statement/SEC), cantumkan di naskah/deskripsi, bedakan dugaan vs terbukti, jangan invent angka.
 - Episode Indonesia yang sudah terjadwal tetap jalan kecuali user bilang lain; pivot berlaku episode baru berikutnya.
 
