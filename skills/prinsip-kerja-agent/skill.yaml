@@ -1,0 +1,5 @@
+name: "prinsip-kerja-agent"
+title: "Prinsip Kerja Agent (Superpowers + Unslop + Caveman)"
+description: "Prinsip kerja adaptasi 5 agent skills GitHub populer (anthropics/skills, obra/superpowers, mattpocock/skills, caveman, unslop) untuk Muse: nanya-rencana-eksekusi, anti tulisan AI kaku, jawaban ringkas hemat token, kebiasaan engineering senior. Gunakan sebagai standar cara kerja di semua tugas, terutama coding, penulisan naskah/konten, dan laporan."
+category: "Work and knowledge"
+include_in_prompt: true

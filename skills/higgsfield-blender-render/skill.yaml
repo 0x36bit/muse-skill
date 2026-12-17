@@ -1,0 +1,5 @@
+name: "higgsfield-blender-render"
+title: "Higgsfield Blender Render"
+description: "Renders a Blender animation (bpy, Cycles) on a rented Higgsfield GPU through to a finished video, with a frame scan, captions, encoding, colour and audio checks, upload, and strict credit rules."
+category: "Work and knowledge"
+include_in_prompt: true
