@@ -1,5 +1,0 @@
-name: "muse-cartoon-2d-gpu-rig"
-title: "Muse Cartoon 2D (GPU-Accelerated Rig Pipeline)"
-description: "Produksi video animasi kartun 2D viral vertikal 9:16 (1080x1920) dari naskah, voiceover lip-sync, animasi rig 2D frame-by-frame berbasis kode, hingga render MP4 dengan akselerasi GPU (NVENC/WebGL). Gunakan untuk semua permintaan video kartun 2D agar karakter bergerak mulus, tanpa slideshow gambar diam dan tanpa bergantung pada API AI video 403."
-category: "Work and knowledge"
-include_in_prompt: true
