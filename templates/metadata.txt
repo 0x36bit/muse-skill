@@ -1,0 +1,9 @@
+Judul:
+Hook frame pertama:
+Caption (maks 2 baris, maks 3 hashtag):
+Komentar pin / komentar Page:
+Thumbnail text:
+Sumber (min 2 untuk berita):
+Lisensi footage:
+Skor cek template: /5
+Status: menunggu APPROVE (belum upload)

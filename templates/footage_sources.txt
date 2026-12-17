@@ -1,0 +1,3 @@
+# Satu baris per klip: file | sumber | lisensi | tanggal ambil | dipakai di episode
+# Footage tidak boleh dipakai ulang antar-episode. Stok ilustratif tidak
+# boleh diklaim sebagai rekaman kejadian asli.

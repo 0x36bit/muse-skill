@@ -7,6 +7,12 @@ description: Pipeline produksi video animasi viral vertikal 9:16 (1080x1920) den
 
 Pipeline end-to-end untuk membuat video vertikal `1080x1920` (`30 fps`, rasio `9:16`) tanpa border hitam dan tanpa API AI video eksternal (anti-403).
 
+> **Asal & pengembangan:** basis skill ini disuplai pemilik repo pada
+> 2026-12-12, lalu dikembangkan substansial dalam produksi: standar baku
+> terkunci Warung Kopi Final (Mode A) dan Dibuntuti Malam Final v2 (Mode B)
+> di bagian bawah file ini adalah parameter hasil produksi dan review
+> pemilik, bukan bagian dari basis awal.
+
 ## ATURAN WAJIB SEMUA MODE
 1. **DILARANG** membuat slideshow gambar statis atau menggambar karakter kapsul polos.
 2. **DILARANG** menimpa rig di atas gambar latar yang sudah berisi karakter (anti-ghosting). Latar dan karakter wajib terpisah 100%.

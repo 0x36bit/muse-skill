@@ -57,3 +57,37 @@ Periksa ketersediaan GPU sebelum merender:
      -c:a aac -b:a 192k -af "loudnorm=I=-14:TP=-1.5:LRA=11" `
      -shortest output_final_9x16.mp4
    ```
+
+---
+
+## Asal & pengembangan produksi kita
+
+Basis skill ini disuplai pemilik repo pada 2026-12-12, lalu dikembangkan dalam
+produksi nyata (rig petani minapadi dan episode kartun 2D berikutnya). Aturan
+berikut adalah hasil upgrade dari review frame-by-frame produksi tersebut dan
+mengikat di atas basis di atas:
+
+### Mode B: render di VM/cloud tanpa GPU
+- NVENC tidak tersedia di VM Linux tanpa GPU (`libcuda` tidak ada); render
+  final memakai CPU `libx264`, bukan memaksakan NVENC.
+- Browser headless untuk WebGL/Canvas memakai Chrome Headless Shell dengan
+  SwiftShader (`--no-sandbox --disable-dev-shm-usage`); hasil frame tetap
+  di-QC dari MP4 final, bukan dari screenshot panggung.
+
+### Aturan rig hasil review produksi
+1. **Latar bersih tanpa karakter.** Jangan menempelkan lengan/kaki kode di atas
+   gambar statis yang sudah punya karakter. Latar bebas karakter, tiap bagian
+   tubuh layer transparan terpisah.
+2. **Satu rig terkunci di semua adegan.** Ciri tokoh (rambut/kumis/pakaian/
+   proporsi) tidak berubah antaradegan.
+3. **Gerak nyata tiap adegan:** lip-sync hanya mulut pembicara, kedip, gerak
+   tangan; tidak ada adegan gambar diam yang hanya di-zoom/pan, tidak ada
+   garis hitam glitch di tepi frame.
+4. **Overlay kedip geometris dilarang** bila tidak menempel persis di mata;
+   kedip digambar sebagai bagian rig, bukan tempelan kotak di wajah.
+5. **Timing terkunci TTS terukur per adegan (ms).** Jangan bagi rata, jangan
+   `atempo`, jangan potong kata; teks punchline tidak tampil sebelum VO.
+6. **Audio final AAC 48 kHz stereo**, sekitar -14 LUFS, true peak ≤ -1 dB;
+   file mono/96 kHz pernah senyap di pemutar pemilik, jadi tidak dipakai.
+7. **Kirim preview ringan (~7 MB) di samping master** agar bisa dibuka dan
+   direview di HP sebelum APPROVE; belum APPROVE berarti belum upload.

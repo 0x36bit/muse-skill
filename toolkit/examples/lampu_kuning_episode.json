@@ -1,0 +1,14 @@
+{
+  "mode": "lampu-kuning",
+  "hook": "Disuruh bayar Rp10 ribu, kepotong Rp48 juta?!",
+  "thumbnail_text": "Rp10 RIBU JADI Rp48 JUTA?!",
+  "scenes": [
+    {"duration": 4, "news": "Korban diminta memasang aplikasi akses jarak jauh oleh penelepon yang mengaku petugas.",
+     "narration": "Disuruh bayar sepuluh ribu rupiah saja"},
+    {"duration": 4, "news": "Nominal transfer diubah dari jarak jauh saat korban tidak melihat layar.",
+     "bars": [["Diminta", 1], ["Terpotong", 48]], "stamp": "MODUS BARU",
+     "narration": "Yang terpotong justru empat puluh delapan juta"},
+    {"duration": 4, "news": "Checklist: jangan pasang aplikasi atas perintah penelepon, putus akses, hubungi bank resmi.",
+     "narration": "Titik baliknya di sini, putus aksesnya dulu"}
+  ]
+}

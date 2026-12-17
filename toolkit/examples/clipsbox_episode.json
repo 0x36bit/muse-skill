@@ -1,0 +1,16 @@
+{
+  "mode": "clipsbox",
+  "hook": "Rental Bang Rian: motor buluk justru paling cuan?",
+  "thumbnail_text": "MOTOR BULUK PALING CUAN?",
+  "scenes": [
+    {"duration": 4, "sign": "RENTAL BANG RIAN", "badge": "3 MOTOR",
+     "narration": "Bang Rian cuma punya tiga motor rental",
+     "dialogue": "Yang buluk ini jangan dijual dulu."},
+    {"duration": 4, "sign": "RENTAL BANG RIAN", "badge": "SEWA BULANAN",
+     "narration": "Motor paling buluk disewa bulanan sama pelanggan tetap",
+     "shirt": [220, 38, 38]},
+    {"duration": 4, "sign": "RENTAL BANG RIAN", "badge": "GENGSI ATAU TIDUR NYENYAK?",
+     "narration": "Pilih gengsi motor baru atau tidur nyenyak tanpa cicilan",
+     "dialogue": "Yang penting kasnya jalan terus."}
+  ]
+}
